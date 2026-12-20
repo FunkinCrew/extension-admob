@@ -41,35 +41,35 @@ class Run
 
 		// Unity Ads SDK
 		final unityAds:FrameworkSDK = new FrameworkSDK();
-		unityAds.downloadLink = 'https://github.com/Unity-Technologies/unity-ads-ios/releases/download/4.19.0/UnityAds.zip';
+		unityAds.downloadLink = 'https://github.com/Unity-Technologies/unity-ads-ios/releases/download/4.22.0/UnityAds.zip';
 		unityAds.needExtractDir = true;
 		sdks.push(unityAds);
 
 		// Unity Mediation Adapter
 		final unityAdapter:FrameworkSDK = new FrameworkSDK();
-		unityAdapter.downloadLink = 'https://dl.google.com/googleadmobadssdk/mediation/ios/unity/UnityAdapter-4.19.0.0.zip';
+		unityAdapter.downloadLink = 'https://dl.google.com/googleadmobadssdk/mediation/ios/unity/UnityAdapter-4.22.0.0.zip';
 		sdks.push(unityAdapter);
 
 		// Pangle Ads SDK
 		final pangleAds:FrameworkSDK = new FrameworkSDK();
-		pangleAds.downloadLink = 'https://lf16-pangle.ibytedtos.com/obj/union-pangle/8da4dab64b41069616a492d9c1b4cda2.zip';
+		pangleAds.downloadLink = 'https://lf16-pangle.ibytedtos.com/obj/union-pangle/fb47df540fc49dd35e07509dc64e51fe.zip';
 		sdks.push(pangleAds);
 
 		// Pangle Mediation Adapter
 		final pangleAdapter:FrameworkSDK = new FrameworkSDK();
-		pangleAdapter.downloadLink = 'https://dl.google.com/googleadmobadssdk/mediation/ios/pangle/PangleAdapter-8.1.1.1.0.zip';
+		pangleAdapter.downloadLink = 'https://dl.google.com/googleadmobadssdk/mediation/ios/pangle/PangleAdapter-8.5.0.6.0.zip';
 		sdks.push(pangleAdapter);
 
 		// Vungle Ads SDK
 		final vungleAds:FrameworkSDK = new FrameworkSDK();
-		vungleAds.downloadLink = 'https://vungle2-cdn-prod.s3.us-east-1.amazonaws.com/sdks/ios/7.7.x/VungleAds-7.7.4.zip';
+		vungleAds.downloadLink = 'https://vungle2-cdn-prod.s3.amazonaws.com/sdks/ios/7.8.x/VungleAds-7.8.1.zip';
 		vungleAds.needExtractDir = true;
 		vungleAds.directoriesToRemove = ['dynamic'];
 		sdks.push(vungleAds);
 
 		// Liftoff Monetize Adapter
 		final liftoffAdapter:FrameworkSDK = new FrameworkSDK();
-		liftoffAdapter.downloadLink = 'https://dl.google.com/googleadmobadssdk/mediation/ios/liftoffmonetize/LiftoffMonetizeAdapter-7.7.4.0.zip';
+		liftoffAdapter.downloadLink = 'https://dl.google.com/googleadmobadssdk/mediation/ios/liftoffmonetize/LiftoffMonetizeAdapter-7.8.1.0.zip';
 		sdks.push(liftoffAdapter);
 
 		return sdks;

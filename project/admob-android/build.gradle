@@ -28,12 +28,12 @@ dependencies
 	implementation('com.google.android.ump:user-messaging-platform:+')
 
 	// Unity Ads SDK and Mediation Adapter
-	implementation('com.unity3d.ads:unity-ads:4.19.0')
-	implementation('com.google.ads.mediation:unity:4.19.0.0')
+	implementation('com.unity3d.ads:unity-ads:4.22.0')
+	implementation('com.google.ads.mediation:unity:4.22.0.0')
 
 	// Pangle Mediation Adapter
-	implementation('com.google.ads.mediation:pangle:8.1.0.5.0')
+	implementation('com.google.ads.mediation:pangle:8.5.0.2.0')
 
 	// Vungle Mediation Adapter
-	implementation('com.google.ads.mediation:vungle:7.7.4.2')
+	implementation('com.google.ads.mediation:vungle:7.8.1.0')
 }
